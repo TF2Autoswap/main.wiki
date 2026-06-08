@@ -16,7 +16,7 @@ The codebase is developed with coding assistance from **Claude** (Anthropic). Al
 
 **Revan** ([cooolbros](https://github.com/cooolbros)) — first Windows tester. Confirmed the tool runs correctly on Windows 10 and provided the first external test log. Also the developer behind several TF2 tools including `vscode-vdf`, one of TF2autoswap's own dependencies.
 
-**Akuji** — veteran TF2 mod developer whose early notice of the project meant a great deal.
+**:Akuji:** ([:Akuji:](https://gamebanana.com/members/2017711)) — veteran TF2 mod developer whose early notice of the project meant a great deal.
 
 **Eevah** — developer of the mods.tf revival project, whose interest in TF2autoswap as a backend tool has been a significant motivation for the project's growth.
 
