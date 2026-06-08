@@ -20,7 +20,7 @@ The codebase is developed with coding assistance from **Claude** (Anthropic). Al
 
 **Eevah** — developer of the mods.tf revival project, whose interest in TF2autoswap as a backend tool has been a significant motivation for the project's growth.
 
-**[mileyDna](https://www.youtube.com/@mileyDna)** — Producer of the SFM version of Wndrwll by Neil Cicierega
+[mileyDna](https://www.youtube.com/@mileyDna) — Producer of the SFM version of Wndrwll by Neil Cicierega
 ---
 
 ## Dependencies
