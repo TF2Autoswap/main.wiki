@@ -31,11 +31,9 @@ This page covers planned features and upcoming versions. Items may shift between
 
 ---
 
-## v4.8 — Material swaps & map assets
+## Version 4.8 - update pulled
 
-- Standard material and texture swapping (VMT/VTF)
-- Basic prop and model swapping for maps
-- Map asset support kept deliberately simple given the complexity of Hammer
+- All development on this update has now ceased due to possible exploit risks. I'll be re-considering looking into this in the future but for now I can't safely ship it.
 
 ---
 
