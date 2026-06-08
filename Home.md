@@ -19,7 +19,7 @@ Welcome to the TF2autoswap wiki. This is the central reference for everything ab
 | [Version History](Version-History) | Summary of all releases |
 | [Troubleshooting](Troubleshooting) | Common issues and fixes |
 | [Credits](Credits-and-Acknowledgements) | People and projects that helped |
-| [AI Assistance](AI Assistance) | My policy in regards to Ai usage within the project |
+| [AI Assistance](AI-Assistance) | My policy in regards to Ai usage within the project |
 
 ---
 
