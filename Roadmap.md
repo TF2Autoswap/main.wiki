@@ -31,7 +31,7 @@ This page covers planned features and upcoming versions. Items may shift between
 
 ---
 
-## Version 4.8 - update pulled
+## Version 4.8 — update pulled
 
 - All development on this update has now ceased due to possible exploit risks. I'll be re-considering looking into this in the future but for now I can't safely ship it.
 
