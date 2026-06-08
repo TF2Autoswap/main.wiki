@@ -19,6 +19,7 @@ The codebase is developed with coding assistance from **Claude** (Anthropic). Al
 **:Akuji:** ([:Akuji:](https://gamebanana.com/members/2017711)) — veteran TF2 mod developer whose early notice of the project meant a great deal.
 
 **Eevah** — developer of the mods.tf revival project, whose interest in TF2autoswap as a backend tool has been a significant motivation for the project's growth.
+
 **[mileyDna](https://www.youtube.com/@mileyDna)mileyDna[mileyDna](https://www.youtube.com/@mileyDna)mileyDna** — Producer of the SFM version of Wndrwll by Neil Cicierega
 ---
 
