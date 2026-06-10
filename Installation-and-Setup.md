@@ -24,7 +24,7 @@
 | **Python** | 3.8+ | 3.11+ |
 | **Additional** | TF2 installed via Steam | TF2 installed via Steam |
 
-*macOS 10.14 (Mojave) or later is also supported. Python 3.8+ required.*
+*MacOS 10.14 (Mojave) or later is also supported. Python 3.8+ required.*
 
 *First run parses TF2's item schema — this may take a moment. Subsequent runs load from cache and start significantly faster.*
 
@@ -98,9 +98,8 @@ On subsequent runs a one-line reminder replaces the full warning.
 
 On first run, Windows may show a warning about pip installing scripts to a location not on PATH. This is standard Windows behaviour and does not affect how the tool works. This warning has been suppressed as of v4.7.
 
-macOS note
+### MacOS note
 TF2autoswap itself should work on macOS 10.14 or later. However, Casual Preloader compatibility with macOS is currently unknown. macOS users are recommended to follow the Linux instructions for the Casual Preloader as a starting point.
----
 
 ## TF2 path detection
 
