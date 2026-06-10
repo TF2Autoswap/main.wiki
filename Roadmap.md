@@ -6,7 +6,7 @@ This page covers planned features and upcoming versions. Items may shift between
 
 ## Current version
 
-**v4.6** — bug fixes and quality of life improvements. See [Version History](Version-History) for details.
+**v4.7** — bug fixes and quality of life improvements. See [Version History](Version-History) for details.
 
 ---
 
