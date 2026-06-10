@@ -10,20 +10,6 @@ This page covers planned features and upcoming versions. Items may shift between
 
 ---
 
-## v4.7 — Search & stability
-
-**Bug fixes:**
-- `derive_world_base()` path fix — world models now pack correctly for standard weapons
-- Custom path auto-appends filename if no `.vpk` extension is given
-- Explicit invalid character check on custom output paths
-- Suppress pip PATH warning on Windows on first run
-
-**Search improvements:**
-- All-class items with no class-specific variants show on all class searches
-- Fix for festive prefix returning incorrect results in weapon search
-
----
-
 ## v4.75 — War paint & skin support
 
 - Dedicated war paint and skin swap section, separate from standard weapon swaps
