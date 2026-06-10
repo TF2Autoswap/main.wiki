@@ -2,7 +2,7 @@
 
 Welcome to the TF2autoswap wiki. This is the central reference for everything about the tool.
 
-**Current version: 4.6**
+**Current version: 4.7**
 
 ---
 
