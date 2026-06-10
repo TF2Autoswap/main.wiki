@@ -33,6 +33,10 @@ Option | What it does
 <li>Find the line that says <strong>Player model defined as</strong> — the keyword is the file name shown there</li>
 </ol>
 <hr>
+<h2>Risk warning</h2>
+<p>On first run the tool shows a risk warning covering VAC bans, competitive league policies, and using the tool while TF2 is closed. Type <code>agree</code> to accept and continue. On subsequent runs a one-line reminder is shown instead.</p>
+<p>To reset the acknowledgement (for testing or a fresh install), delete <code>output/.acknowledged</code> from the tool folder.</p>
+<hr>
 <h2>Dry run</h2>
 <p>Use <code>--dry-run</code> to preview a swap without writing any files:</p>
 <pre><code>python3 tf2autoswap.py scattergun pistol --weapon --dry-run
