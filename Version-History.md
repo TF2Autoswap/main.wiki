@@ -1,6 +1,6 @@
 # Version History
 
-A summary of all releases. Full release notes are on the [[releases page](https://github.com/TF2Autoswap/releases/releases)](https://github.com/TF2Autoswap/releases/releases).
+A summary of all releases. Full release notes are on the [releases page](https://github.com/TF2Autoswap/releases/releases).
 
 ---
 
