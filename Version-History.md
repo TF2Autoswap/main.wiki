@@ -1,12 +1,31 @@
 # Version History
 
-A summary of all releases. Full release notes are on the [releases page](https://github.com/TF2Autoswap/releases/releases).
+A summary of all releases. Full release notes are on the [[releases page](https://github.com/TF2Autoswap/releases/releases)](https://github.com/TF2Autoswap/releases/releases).
 
 ---
 
-## v4.6 — Current release
+## v4.7 — Current release
 
-Bug fixes and quality of life improvements.
+Bug fixes, schema caching, and the startup risk acknowledgement system.
+
+**Fixed**
+- World model flat path generation — minigun and similar flat-structure weapons now pack correctly
+- Windows pip PATH warning suppressed on first run
+- Custom output paths with no `.vpk` extension now have the filename appended automatically
+- Shell-special characters (`|`, `&`, `;`, etc.) added to invalid path character checks
+- Festive ornament models excluded from weapon searches via path-based blocklist
+
+**Changed**
+- All-class items with no class-specific variants now appear in all class searches
+
+**Added**
+- Schema caching — `items_game.txt` parsed once, cached to `output/schema_cache.json`. Refreshes automatically after TF2 updates.
+- Startup risk warning — shown on every run. First run requires typing `agree` before continuing. Covers VAC risk, competitive league policies, and using the tool while TF2 is closed.
+- Acknowledgement flag — stored in `output/.acknowledged` as a SHA256 hash for light tamper-resistance. Verifiable with: `hashlib.sha256(b"tf2autoswap_acknowledged").hexdigest()`
+
+---
+
+## v4.6 [Legacy]
 
 - World model detection fixed — weapons now pack both viewmodel and worldmodel correctly
 - All-class cosmetic class filtering fixed — correct class variants shown per class search
