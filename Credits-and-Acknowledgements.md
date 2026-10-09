@@ -14,7 +14,7 @@ The codebase is developed with LLM driven coding assistance. All direction, deci
 
 **cukei** — creator of the [Casual Preloader](https://cueki.github.io/casual-pre-loader/), without which TF2autoswap's output would be significantly harder to use. Early technical feedback on the project was also greatly appreciated.
 
-**Revan** ([cooolbros](https://github.com/cooolbros)) — first Windows tester. Confirmed the tool runs correctly on Windows 10 and provided the first external test log. Also the developer behind several TF2 tools including `vscode-vdf`, one of TF2autoswap's own dependencies.
+**Revan** ([cooolbros](https://github.com/cooolbros)) — first Windows tester. Confirmed the tool runs correctly on Windows 10 and provided the first external test log. Also the developer behind several TF2 tools, including `vscode-vdf`.
 
 **:Akuji:** ([:Akuji:](https://gamebanana.com/members/2017711)) — veteran TF2 mod developer whose early notice of the project meant a great deal.
 
@@ -27,7 +27,7 @@ The codebase is developed with LLM driven coding assistance. All direction, deci
 | `vpk` | [ValvePython](https://github.com/ValvePython/vpk) | MIT | Reading and writing Valve VPK files |
 | `vdf` | [ValvePython](https://github.com/ValvePython/vdf) | MIT | Parsing Valve KeyValues format |
 
-Both libraries install automatically on first run.
+Both are declared in `pyproject.toml` and installed with the project.
 
 ---
 
@@ -39,4 +39,4 @@ TF2autoswap started as a single Python script written to replace A Head Full of 
 
 ## Licence
 
-TF2autoswap is licensed under GNU GENERAL PUBLIC LICENSE
+TF2autoswap is licensed under the GNU General Public Licence v3 — see the `License` file.

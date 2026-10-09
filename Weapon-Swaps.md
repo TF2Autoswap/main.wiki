@@ -54,6 +54,10 @@ You can still proceed past any warning. The choice is yours.
 
 ## Command line examples
 
+These use `python3` as shorthand for the interpreter inside your virtualenv, so
+`venv/bin/python tf2autoswap.py` on Linux and `venv\Scripts\python tf2autoswap.py` on
+Windows.
+
 Basic weapon swap:
 
 ```

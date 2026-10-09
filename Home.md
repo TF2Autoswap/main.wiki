@@ -41,7 +41,7 @@ Output files work with the [Casual Preloader](https://cueki.github.io/casual-pre
 
 1. Download the latest release from the [releases page](https://github.com/TF2Autoswap/releases/releases)
 2. Extract the zip
-3. Run `python3 tf2autoswap.py`
+3. Install the dependencies, then run the tool: `./run.fish` on fish, or `python3 -m venv venv && venv/bin/pip install -e . && venv/bin/python tf2autoswap.py` otherwise
 
 See [Installation & Setup](https://github.com/TF2Autoswap/main/wiki/Installation-and-Setup) for full details.
 

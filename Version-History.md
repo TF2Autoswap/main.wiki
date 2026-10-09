@@ -4,7 +4,28 @@ A summary of all releases. Full release notes are on the [releases page](https:/
 
 ---
 
-## v4.7 — Current release
+## v4.8 — Current release
+
+Skin and material swaps, map prop swaps, prop size checking, and security hardening.
+
+**Security**
+- CRITICAL: schema file size validation — `load_schema()` enforces a 200MB limit on `items_game.txt`
+- CRITICAL: cache file size validation — 100MB limit; oversized caches are deleted and regenerated
+- 12 new security regression tests in `tests/test_security_schema.py`
+
+**Added**
+- Skin / material swaps — apply a custom reskin to any weapon or cosmetic, either by importing a folder from disk or copying another in-game item's textures. All materials pass through the non-optional safety layer, which refuses anything usable as a wallhack
+- Prop size checking — prop swaps compare hull bounding boxes and warn at 2.5x or more difference on the longest axis
+- Material transport for disk imports — sibling `materials/` folders are bundled and safety checked
+- Organised import folders — `imports/` with `cosmetics/`, `weapons/`, `props/` and `inventory/` subfolders
+
+**Changed**
+- State directory moved from `output/.tf2autoswap/` to `.tf2autoswap/` at the project root
+- Dependencies are declared in `pyproject.toml` and installed with the project, rather than fetched at run time
+
+---
+
+## v4.7 [Legacy]
 
 Bug fixes, schema caching, and the startup risk acknowledgement system.
 
@@ -21,7 +42,7 @@ Bug fixes, schema caching, and the startup risk acknowledgement system.
 **Added**
 - Schema caching — `items_game.txt` parsed once, cached to `output/schema_cache.json`. Refreshes automatically after TF2 updates.
 - Startup risk warning — shown on every run. First run requires typing `agree` before continuing. Covers VAC risk, competitive league policies, and using the tool while TF2 is closed.
-- Acknowledgement flag — stored in `output/.acknowledged` as a SHA256 hash for light tamper-resistance. Verifiable with: `hashlib.sha256(b"tf2autoswap_acknowledged").hexdigest()`
+- Acknowledgement flag — stored in `output/.acknowledged` as a SHA256 hash for light tamper-resistance. Verifiable with: `hashlib.sha256(b"tf2autoswap_acknowledged").hexdigest()`. In v4.8 this moved to `.tf2autoswap/.acknowledged` at the project root.
 
 ---
 

@@ -4,7 +4,7 @@
 
 ## First steps for any issue
 
-1. Check the log file — `output/tf2autoswap.log` in the tool folder records all errors with timestamps
+1. Check the log file — `tf2autoswap.log` in the tool folder records all errors with timestamps
 2. Try `--dry-run` to test without writing any files
 3. Use `--list` to verify the tool can find and search models
 
@@ -16,7 +16,7 @@
 
 **Message:** `TF2 not found. Set the path manually with the tf/ directory.`
 
-**Cause:** The tool checked common Steam paths and did not find TF2.
+**Cause:** The tool checked Steam's library folders and the common install paths, and did not find TF2.
 
 **Fix:** Set the path manually:
 
@@ -45,19 +45,30 @@ python3 tf2autoswap.py --tf2 "/path/to/steamapps/common/Team Fortress 2/tf"
 
 **Message:** `(tf2_schema.py not found — friendly names and clip warnings off)`
 
-**Cause:** `tf2_schema.py` is missing from the tool folder, or the `vdf` library failed to install.
+**Cause:** `tf2_schema.py` is missing from the tool folder, or the `vdf` library is not installed in the virtualenv.
 
 **Fix:** Make sure `tf2_schema.py` is in the same folder as `tf2autoswap.py`. The tool works without it but loses friendly names and warnings.
 
 ---
 
-### Windows PATH warning on first run
+### Missing `vpk` or `vdf`
 
-**Message:** `WARNING: The script vpk.exe is installed in '...' which is not on PATH.`
+**Message:** `ImportError: The 'vpk' library is required ...`
 
-**Cause:** Standard Windows behaviour when pip installs scripts to a location not on PATH.
+**Cause:** The dependencies were never installed into the virtualenv. They are declared in
+`pyproject.toml` and installed with the project, rather than fetched at run time.
 
-**Fix:** Nothing — this warning is harmless and does not affect how the tool works. As of v4.7 this warning is suppressed automatically. If you are on an older version, upgrading to v4.7 resolves it.
+**Fix:** Install them, then run the tool again:
+
+```
+python3 -m venv venv
+venv/bin/pip install -e .
+venv/bin/python tf2autoswap.py
+```
+
+On Windows the middle line is `venv\Scripts\python -m pip install -e .` and the last is
+`venv\Scripts\python tf2autoswap.py`. If you use fish,
+`./run.fish` does all of this for you.
 
 ---
 
@@ -65,7 +76,7 @@ python3 tf2autoswap.py --tf2 "/path/to/steamapps/common/Team Fortress 2/tf"
 
 **Cause:** The acknowledgement flag file already exists from a previous run.
 
-**Fix:** This is expected behaviour — the full warning only shows on first run. If you need to reset it, delete `output/.acknowledged` from the tool folder.
+**Fix:** This is expected behaviour — the full warning only shows on first run. If you need to reset it, delete `.tf2autoswap/.acknowledged` from the tool folder.
 
 ---
 
@@ -103,7 +114,7 @@ python3 tf2autoswap.py --tf2 "/path/to/steamapps/common/Team Fortress 2/tf"
 
 ## Log file
 
-The log file is at `output/tf2autoswap.log` inside the tool folder. It records:
+The log file is at `tf2autoswap.log` inside the tool folder. It is not inside `output/`.
 
 - Every successful build with source, target, and output path
 - Every error with a timestamp
@@ -121,4 +132,4 @@ Open an issue on the [[GitHub repository](https://github.com/TF2Autoswap/main/is
 - What you were trying to do
 - What happened instead
 - Your operating system and Python version
-- The relevant section of `output/tf2autoswap.log`
+- The relevant section of `tf2autoswap.log`

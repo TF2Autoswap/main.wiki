@@ -50,6 +50,10 @@ addon_name/
 
 ## Custom output path
 
+Examples use `python3` as shorthand for the interpreter inside your virtualenv, so
+`venv/bin/python tf2autoswap.py` on Linux and `venv\Scripts\python tf2autoswap.py` on
+Windows.
+
 You can specify any folder as the output location. The filename is added automatically if you give a folder path rather than a full file path.
 
 ```
@@ -62,7 +66,7 @@ If the path is not writable, the tool falls back to the default output folder an
 
 ## Managing built mods
 
-Use **option 3** from the main menu, or `--list-mods` from the command line, to view and remove mods you have built.
+Use **option 5** from the main menu, or `--list-mods` from the command line, to view and remove mods you have built.
 
 The mod manager scans the `output/` folder including any subfolders, with subfolder mods shown separately.
 
