@@ -6,20 +6,7 @@ This page covers planned features and upcoming versions. Items may shift between
 
 ## Current version
 
-**v4.7** — bug fixes and quality of life improvements. See [Version History](Version-History) for details.
-
----
-
-## v4.75 — War paint & skin support
-
-- Dedicated war paint and skin swap section, separate from standard weapon swaps
-- War paints use a different system to standard model swaps and require their own handling
-
----
-
-## Version 4.8 — update pulled
-
-- All development on this update has now ceased due to possible exploit risks. I'll be re-considering looking into this in the future but for now I can't safely ship it.
+**v4.8** — See [Version History](Version-History) for details.
 
 ---
 
@@ -51,8 +38,6 @@ This page covers planned features and upcoming versions. Items may shift between
 ---
 
 ## v5 — GUI release
-
-The major release. Everything changes here.
 
 - **Frutiger Aero aesthetic** — glossy, glassy, soft, rounded
 - **Colours** — black main, orange accent (TF2 colours)
