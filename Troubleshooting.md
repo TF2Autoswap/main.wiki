@@ -43,7 +43,7 @@ python3 tf2autoswap.py --tf2 "/path/to/steamapps/common/Team Fortress 2/tf"
 
 ### Friendly names not showing
 
-**Message:** `(tf2_schema.py not found — friendly names and clip warnings off)`
+**Message:** `(tf2_schema.py not found — friendly names and swap warnings off)`
 
 **Cause:** `tf2_schema.py` is missing from the tool folder, or the `vdf` library is not installed in the virtualenv.
 

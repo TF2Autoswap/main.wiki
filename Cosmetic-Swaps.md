@@ -20,6 +20,9 @@ Search for the cosmetic you want to replace. This is the slot that will show the
 
 The search is flexible — try the item's name, part of its name, or its internal keyword.
 
+If the item database is available, "Pick from my inventory file" is offered alongside search, so
+you can choose the target from items you own.
+
 ### Step 3 — Replacement source
 
 Choose where the replacement model comes from:
@@ -28,9 +31,10 @@ Choose where the replacement model comes from:
 | --- | --- |
 | TF2's built-in cosmetics | Swapping one TF2 item for another |
 | Import a model from disk | Using a custom model downloaded from Gamebanana or elsewhere |
+| My inventory file | Picking an item you actually own |
 
-If you loaded your inventory from file first (main menu option 7), it is offered here as
-well, so you can pick an item you actually own.
+The inventory option is always offered. If you have not loaded an inventory file yet, the tool
+asks for its path on the spot rather than making you go back to the main menu.
 
 ### Step 4 — Confirm
 

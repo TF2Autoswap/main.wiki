@@ -39,4 +39,4 @@ TF2autoswap started as a single Python script written to replace A Head Full of 
 
 ## Licence
 
-TF2autoswap is licensed under the GNU General Public Licence v3 — see the `License` file.
+TF2autoswap is licensed under the GNU General Public Licence v3 — see the `docs/License` file.
